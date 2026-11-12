@@ -1,0 +1,14 @@
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\bin\Debug\net10.0\systemreminder.exe
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\bin\Debug\net10.0\systemreminder.deps.json
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\bin\Debug\net10.0\systemreminder.runtimeconfig.json
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\bin\Debug\net10.0\systemreminder.dll
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\bin\Debug\net10.0\systemreminder.pdb
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\obj\Debug\net10.0\systemreminder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\obj\Debug\net10.0\systemreminder.AssemblyInfoInputs.cache
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\obj\Debug\net10.0\systemreminder.AssemblyInfo.cs
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\obj\Debug\net10.0\systemreminder.csproj.CoreCompileInputs.cache
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\obj\Debug\net10.0\systemreminder.dll
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\obj\Debug\net10.0\refint\systemreminder.dll
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\obj\Debug\net10.0\systemreminder.pdb
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\obj\Debug\net10.0\systemreminder.genruntimeconfig.cache
+C:\Users\stu2000\Desktop\C#\system reminder\systemreminder\obj\Debug\net10.0\ref\systemreminder.dll
